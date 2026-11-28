@@ -290,3 +290,11 @@
   });
   choose("all");
 })();
+
+document.getElementById("wechat-link").addEventListener("click", event => {
+  const dialog = document.getElementById("wechat-dialog");
+  if (typeof dialog.showModal === "function" && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault();
+    dialog.showModal();
+  }
+});
