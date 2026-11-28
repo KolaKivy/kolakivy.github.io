@@ -359,3 +359,14 @@ dialog::backdrop{background:#090f2dd8}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+.news{background:#fff1be}
+.news-list{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.news-list li{display:grid;grid-template-columns:6em 1fr;gap:clamp(10px,2vw,32px);padding:13px 0;border-bottom:1px solid #a89962;align-items:baseline}
+.news-list time{font-weight:850;white-space:nowrap}
+.news-list a{font-weight:800;text-underline-offset:3px}
+.news summary{cursor:pointer;width:fit-content;margin:16px 0 0;font-weight:850}
+.news details[open] summary{margin-bottom:16px}
+.news details:not([open]) summary span:last-child,.news details[open] summary span:first-child{display:none}
+.hero-actions img{object-fit:contain}
+.hero-actions a[href*="xiaohongshu"] img{width:36px}
