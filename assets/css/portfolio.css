@@ -124,6 +124,7 @@ h2{font:1000 clamp(43px,6vw,84px)/.94 var(--display);letter-spacing:-.073em}
 [data-theme="vision"]{--card-color:#b4adff;--card-surface:#eeebff;--card-deep:#4733a8}
 [data-theme="control"]{--card-color:#ffab80;--card-surface:#fff1e5;--card-deep:#a73513}
 [data-theme="infra"]{--card-color:#8ce2d3;--card-surface:#e0fbf2;--card-deep:#11675b}
+[data-theme="multimodal"]{--card-color:#9ce5ff;--card-surface:#eafaff;--card-deep:#075878}
 [data-theme="agent"]{--card-color:#f5c5f2;--card-surface:#fff0fc;--card-deep:#7b246e}
 .paper-card{
   display:flex;flex-direction:column;min-width:0;position:relative;background:#fffdf6;

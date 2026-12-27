@@ -20,9 +20,69 @@ window.portfolioPublications = {
       "id": "agent",
       "label_zh": "智能体与自主优化",
       "label_en": "Agents & Autonomous Optimization"
+    },
+    {
+      "id": "multimodal",
+      "label_zh": "多模态",
+      "label_en": "Multimodal"
     }
   ],
   "papers": [
+    {
+      "id": "StreamReason",
+      "title": "StreamReason: Observer-Centric Streaming Reasoning over Persistent Spatial Memory",
+      "category": "multimodal",
+      "status": "UNDER REVIEW",
+      "evidence": "no_public_acceptance_found",
+      "award": null,
+      "year": 2026,
+      "authors": [
+        {
+          "name": "Guangyu Chen",
+          "equal_contribution": true
+        },
+        {
+          "name": "Qiwei Liang",
+          "equal_contribution": true
+        },
+        {
+          "name": "Shaolong Zhu",
+          "equal_contribution": true
+        },
+        {
+          "name": "Yifan Xie",
+          "equal_contribution": false
+        },
+        {
+          "name": "Ruicheng Zhang",
+          "equal_contribution": false
+        },
+        {
+          "name": "Wenhao Zhang",
+          "equal_contribution": false
+        },
+        {
+          "name": "Renjing Xu",
+          "equal_contribution": false
+        },
+        {
+          "name": "Wenbo Ding",
+          "equal_contribution": false
+        }
+      ],
+      "institutions": [
+        "Tsinghua University",
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Peking University"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26331"
+      },
+      "figure": "assets/portfolio/streamreason.png",
+      "figureSource": "https://arxiv.org/html/2612.26331v1/main.png",
+      "media": [],
+      "otherDemos": []
+    },
     {
       "id": "Poisoning",
       "title": "Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1% Poisoning",
@@ -423,8 +483,8 @@ window.portfolioPublications = {
       "id": "MM-ABC",
       "title": "MM-ABC: Towards Generalist Mobile Manipulation via Seeing, Coordinating and Imagining",
       "category": "control",
-      "status": "UNDER REVIEW",
-      "evidence": "no_public_acceptance_found",
+      "status": "ICLR 2027",
+      "evidence": "author_reported",
       "award": null,
       "year": 2026,
       "authors": [
