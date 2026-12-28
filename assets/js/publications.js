@@ -1196,7 +1196,7 @@ window.portfolioPublications = {
       "id": "DexAC-WM",
       "title": "Not All Actions Are Equal: Rethinking Conditioning for Dexterous World Model",
       "category": "vision",
-      "status": "AAAI 2028",
+      "status": "AAAI 2027",
       "evidence": "author_reported",
       "award": null,
       "year": 2026,
