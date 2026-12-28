@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <defs>
+    <radialGradient id="ag-orb" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffd2eb"/>
+      <stop offset="35%" stop-color="#ff65a3"/>
+      <stop offset="78%" stop-color="#b42980"/>
+      <stop offset="100%" stop-color="#69155d"/>
+    </radialGradient>
+    <linearGradient id="ag-ring1" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#b89aff"/>
+      <stop offset="50%" stop-color="#713be8"/>
+      <stop offset="100%" stop-color="#3c1a96"/>
+    </linearGradient>
+    <linearGradient id="ag-ring2" x1="85%" y1="15%" x2="15%" y2="85%">
+      <stop offset="0%" stop-color="#ffff9b"/>
+      <stop offset="50%" stop-color="#f5ff45"/>
+      <stop offset="100%" stop-color="#e59e10"/>
+    </linearGradient>
+    <linearGradient id="ag-core" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffef0"/>
+      <stop offset="60%" stop-color="#f5ff45"/>
+      <stop offset="100%" stop-color="#ff942e"/>
+    </linearGradient>
+    <filter id="ag-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#2a0a3d" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#ag-shadow)">
+    <!-- Outer self-evolving thick vinyl orbital loop (top-left arc) -->
+    <path d="M52 142 C32 95 58 40 112 32 C154 26 191 52 200 90" stroke="#16172e" stroke-width="28" stroke-linecap="round"/>
+    <path d="M52 142 C32 95 58 40 112 32 C154 26 191 52 200 90" stroke="url(#ag-ring1)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M56 126 C44 88 66 47 112 40 C142 36 171 50 185 74" stroke="#d5c4ff" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <!-- Top-right chunky arrow head -->
+    <path d="M174 88 L208 106 L214 68 Z" fill="url(#ag-ring1)" stroke="#16172e" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Bottom-right self-evolving orbital loop -->
+    <path d="M188 98 C208 145 182 200 128 208 C86 214 49 188 40 150" stroke="#16172e" stroke-width="28" stroke-linecap="round"/>
+    <path d="M188 98 C208 145 182 200 128 208 C86 214 49 188 40 150" stroke="url(#ag-ring2)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M184 114 C196 152 174 193 128 200 C98 204 69 190 55 166" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+    <!-- Bottom-left chunky arrow head -->
+    <path d="M66 152 L32 134 L26 172 Z" fill="url(#ag-ring2)" stroke="#16172e" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Central 3D vinyl neural core orb -->
+    <circle cx="120" cy="120" r="56" fill="url(#ag-orb)" stroke="#16172e" stroke-width="7"/>
+    <!-- Specular vinyl highlight -->
+    <ellipse cx="101" cy="94" rx="22" ry="13" transform="rotate(-24 101 94)" fill="#ffffff" opacity="0.45"/>
+    <!-- Neural network nodes inside core -->
+    <path d="M95 112 L120 96 L145 112 L134 142 L106 142 Z M120 96 L120 122 M95 112 L120 122 L145 112 M106 142 L120 122 L134 142" stroke="#fff8e7" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    <circle cx="120" cy="122" r="12" fill="url(#ag-core)" stroke="#16172e" stroke-width="4"/>
+    <circle cx="120" cy="96" r="7" fill="#fff8e7" stroke="#16172e" stroke-width="3.5"/>
+    <circle cx="95" cy="112" r="7" fill="#55edbb" stroke="#16172e" stroke-width="3.5"/>
+    <circle cx="145" cy="112" r="7" fill="#55edbb" stroke="#16172e" stroke-width="3.5"/>
+    <circle cx="106" cy="142" r="6.5" fill="#f5ff45" stroke="#16172e" stroke-width="3.5"/>
+    <circle cx="134" cy="142" r="6.5" fill="#f5ff45" stroke="#16172e" stroke-width="3.5"/>
+    <!-- Floating arcade spark stars -->
+    <path d="M40 34 L46 48 L60 54 L46 60 L40 74 L34 60 L20 54 L34 48 Z" fill="#f5ff45" stroke="#16172e" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M196 170 L200 180 L210 184 L200 188 L196 198 L192 188 L182 184 L192 180 Z" fill="#55edbb" stroke="#16172e" stroke-width="3.5" stroke-linejoin="round"/>
+  </g>
+</svg>

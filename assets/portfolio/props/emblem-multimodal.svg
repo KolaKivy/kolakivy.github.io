@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <defs>
+    <linearGradient id="mm-body" x1="15%" y1="10%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#8be0ff"/>
+      <stop offset="45%" stop-color="#43b6ff"/>
+      <stop offset="100%" stop-color="#1746ef"/>
+    </linearGradient>
+    <linearGradient id="mm-screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c275e"/>
+      <stop offset="100%" stop-color="#101533"/>
+    </linearGradient>
+    <linearGradient id="mm-bubble" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffa8"/>
+      <stop offset="55%" stop-color="#f5ff45"/>
+      <stop offset="100%" stop-color="#e5b818"/>
+    </linearGradient>
+    <linearGradient id="mm-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9affdd"/>
+      <stop offset="100%" stop-color="#22c799"/>
+    </linearGradient>
+    <filter id="mm-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#091f5c" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#mm-shadow)">
+    <!-- 3D extruded arcade cube shell -->
+    <rect x="28" y="64" width="154" height="134" rx="30" fill="#10299c" stroke="#16172e" stroke-width="7"/>
+    <rect x="22" y="54" width="154" height="132" rx="30" fill="url(#mm-body)" stroke="#16172e" stroke-width="7"/>
+    <!-- Gloss highlight strip -->
+    <path d="M50 66 H148" stroke="#c8f2ff" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+    <!-- Inner video viewport screen -->
+    <rect x="39" y="76" width="120" height="86" rx="18" fill="url(#mm-screen)" stroke="#16172e" stroke-width="5"/>
+    <!-- Spatial coordinate reticle corners -->
+    <path d="M52 96 V87 H61 M146 96 V87 H137 M52 142 V151 H61 M146 142 V151 H137" stroke="#43b6ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <!-- Chunky Play button + Audio waveform bars -->
+    <path d="M64 102 L94 119 L64 136 Z" fill="#f5ff45" stroke="#16172e" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="104" y="109" width="9" height="20" rx="4.5" fill="url(#mm-bar)"/>
+    <rect x="117" y="96" width="9" height="46" rx="4.5" fill="url(#mm-bar)"/>
+    <rect x="130" y="104" width="9" height="30" rx="4.5" fill="url(#mm-bar)"/>
+    <!-- Floating yellow comic speech bubble badge (top-right break-out) -->
+    <path d="M130 24 H202 C214 24 222 32 222 44 V78 C222 90 214 98 202 98 H166 L146 114 L150 98 H130 C118 98 110 90 110 78 V44 C110 32 118 24 130 24 Z" fill="url(#mm-bubble)" stroke="#16172e" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Speech bubble playful dots / text bars -->
+    <circle cx="144" cy="61" r="7" fill="#1746ef"/>
+    <circle cx="166" cy="61" r="7" fill="#ff65a3"/>
+    <circle cx="188" cy="61" r="7" fill="#ff942e"/>
+    <!-- Bottom spatial coordinate pill -->
+    <rect x="148" y="162" width="66" height="42" rx="14" fill="#fff8e7" stroke="#16172e" stroke-width="5.5"/>
+    <circle cx="168" cy="183" r="8" fill="#ff942e" stroke="#16172e" stroke-width="3"/>
+    <path d="M183 177 H201 M183 189 H196" stroke="#16172e" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>
