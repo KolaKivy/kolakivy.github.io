@@ -29,6 +29,69 @@ window.portfolioPublications = {
   ],
   "papers": [
     {
+      "id": "HIVE",
+      "title": "HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation",
+      "category": "control",
+      "status": "UNDER REVIEW",
+      "evidence": "no_public_acceptance_found",
+      "award": null,
+      "year": 2026,
+      "authors": [
+        {
+          "name": "Boyang Cai",
+          "equal_contribution": true
+        },
+        {
+          "name": "Shihang Weng",
+          "equal_contribution": true
+        },
+        {
+          "name": "Qiwei Liang",
+          "equal_contribution": false
+        },
+        {
+          "name": "Xiangyu Chen",
+          "equal_contribution": false
+        },
+        {
+          "name": "Zhengtu Liang",
+          "equal_contribution": false
+        },
+        {
+          "name": "Wenjie Zhang",
+          "equal_contribution": false
+        },
+        {
+          "name": "Yu Yan",
+          "equal_contribution": false
+        },
+        {
+          "name": "Jiawei Li",
+          "equal_contribution": false
+        },
+        {
+          "name": "Xinping Huang",
+          "equal_contribution": false
+        },
+        {
+          "name": "Renjing Xu",
+          "equal_contribution": false
+        }
+      ],
+      "institutions": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Shenzhen University",
+        "GPUFree"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.38369"
+      },
+      "figure": "assets/portfolio/hive.webp",
+      "figureSource": "https://arxiv.org/pdf/2612.38369",
+      "media": [],
+      "otherDemos": []
+    },
+    {
       "id": "StreamReason",
       "title": "StreamReason: Observer-Centric Streaming Reasoning over Persistent Spatial Memory",
       "category": "multimodal",
